@@ -1,0 +1,19 @@
+:root { --ink: #1c1f2a; --sub: #5a6070; --line: #e3e0d8; --bg: #faf8f3; --accent: #2b3a67; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; color: var(--ink); background: var(--bg); line-height: 1.8; }
+header { background: #0f1426; color: #f1ede4; padding: 40px 24px 32px; }
+header .wrap, main .wrap, footer .wrap { max-width: 760px; margin: 0 auto; }
+header h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: .04em; }
+header p { margin: 0; color: #c9c4b8; }
+main { padding: 32px 24px 48px; }
+h2 { font-size: 20px; border-left: 4px solid var(--accent); padding-left: 10px; margin: 36px 0 12px; }
+h3 { font-size: 16px; margin: 24px 0 6px; }
+p, li { font-size: 15px; }
+.en { color: var(--sub); font-size: 14px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; margin: 16px 0; }
+.badge { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 6px 14px; font-size: 14px; }
+.badge .yt { width: 26px; height: 18px; background: #ff0000; border-radius: 5px; position: relative; }
+.badge .yt::after { content: ""; position: absolute; left: 10px; top: 5px; border-left: 8px solid #fff; border-top: 4px solid transparent; border-bottom: 4px solid transparent; }
+a { color: var(--accent); }
+nav a { margin-right: 18px; color: #f1ede4; }
+footer { border-top: 1px solid var(--line); padding: 20px 24px; color: var(--sub); font-size: 13px; }
