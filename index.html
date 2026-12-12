@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>よるの雑学図書館 アップローダー</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>よるの雑学図書館 アップローダー</h1>
+    <p>Yoru no Zatsugaku Toshokan Uploader — a personal upload tool for one YouTube channel</p>
+    <p style="margin-top:14px"><nav><a href="index.html">ホーム / Home</a><a href="privacy.html">プライバシーポリシー / Privacy Policy</a><a href="terms.html">利用規約 / Terms</a></nav></p>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <span class="badge"><span class="yt"></span>Developed with YouTube API Services</span>
+
+    <h2>このツールについて</h2>
+    <p>「よるの雑学図書館 アップローダー」は、YouTube チャンネル「よるの雑学図書館」（睡眠用の雑学朗読チャンネル）の運営者が、自分のパソコンで作った動画を自分のチャンネルにアップロードするための個人用ツールです。</p>
+    <p class="en">This is a private, single-user tool. The owner of the YouTube channel "よるの雑学図書館" uses it to upload videos they produced to their own channel. It is not offered to other users.</p>
+
+    <h2>できること</h2>
+    <div class="card">
+      <ul>
+        <li>動画のアップロード（YouTube Data API の videos.insert）</li>
+        <li>タイトル・説明・タグの設定と、公開日時の予約</li>
+        <li>サムネイル画像の登録（thumbnails.set）</li>
+        <li>日本語字幕ファイルの登録（captions.insert）</li>
+      </ul>
+      <p class="en">Uploads videos, sets title / description / tags and a scheduled publish time, sets the thumbnail and uploads Japanese captions — only on the owner's own channel.</p>
+    </div>
+
+    <h2>使い方</h2>
+    <ol>
+      <li>チャンネルの持ち主が Google アカウントでログインし、Google の許可画面でアクセスを許可します（OAuth 2.0）。</li>
+      <li>ツールは、完成した動画ファイルと、タイトル・説明・予約日時などの情報を YouTube に送ります。</li>
+      <li>YouTube Studio で、予約が入ったことを確認します。</li>
+    </ol>
+    <p class="en">The channel owner signs in with Google (OAuth 2.0) and grants access. The tool then sends the finished video and its metadata to YouTube. The result can be checked in YouTube Studio.</p>
+
+    <h2>データの扱い</h2>
+    <p>このツールは、YouTube から受け取ったデータを外部に送ったり、第三者と共有したりしません。詳しくは <a href="privacy.html">プライバシーポリシー</a> をご覧ください。</p>
+    <p class="en">No YouTube data is shared with third parties. See the <a href="privacy.html">Privacy Policy</a>.</p>
+  </div>
+</main>
+<footer><div class="wrap">© よるの雑学図書館 ／ <a href="privacy.html">Privacy Policy</a> ／ <a href="terms.html">Terms</a> ／ YouTube is a trademark of Google LLC.</div></footer>
+</body>
+</html>
